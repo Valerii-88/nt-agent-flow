@@ -579,3 +579,6 @@ pre {
   background: #101722;
   color: #aab5ca;
 }
+.scene button {
+  pointer-events: auto;
+}
